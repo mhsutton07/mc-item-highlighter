@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "item_highlighter",
+  "version": "${version}",
+  "name": "Item Highlighter",
+  "description": "Highlights dropped items on the ground to prevent despawning",
+  "authors": [
+    "mhsutton07"
+  ],
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "io.github.mhsutton07.itemhighlighter.ItemHighlighterClient"
+    ]
+  },
+  "mixins": [
+    "item_highlighter.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.5",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1",
+    "java": ">=21"
+  }
+}
